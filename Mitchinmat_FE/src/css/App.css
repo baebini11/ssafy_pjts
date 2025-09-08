@@ -1,0 +1,52 @@
+@font-face {
+  font-family: 'MyCustomFont';
+  src: url('../assets/font/amst.ttf') format('truetype');
+}
+
+:root {
+  --app-height: 100%;
+}
+
+html, body {
+  touch-action: none;
+  padding: 0;
+  margin: 0;
+  width: 100vw;
+  height: 100vh;
+  height: var(--app-height);
+}
+
+body{
+  -ms-overflow-style: none;
+}
+
+#root {
+  height: 100%;
+}
+
+ ::-webkit-scrollbar {
+   display: none;
+ }
+ 
+
+.App {
+    text-align: center;
+    font-family: 'MyCustomFont';
+    font-size: 24px; /* 원하는 글씨 크기로 설정 */
+    font-weight: 900; /* 글씨를 더 두껍게 설정, 필요에 따라 값을 조정 */
+  }
+
+
+  @font-face {
+    font-family: 'S-Core4';
+    src: url('../assets/fonts/S-Core_Dream/S-Core4.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'S-Core5';
+    src: url('../assets/fonts/S-Core_Dream/S-Core5.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+  } 

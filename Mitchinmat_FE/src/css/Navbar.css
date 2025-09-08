@@ -1,0 +1,25 @@
+
+.nav-button{
+  height: 100%;
+  width: 33.33%;
+  z-index: inherit;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;
+  background-color: white;
+  border: solid, 1px, white;
+}
+
+/* .nav-button:hover{
+  cursor: pointer;
+background-color: #c5c5c5; 
+} */
+
+.nav-icon *{
+  fill: black;
+}
+
+.nav-icon-active *{
+  fill: #92DCE5;
+}

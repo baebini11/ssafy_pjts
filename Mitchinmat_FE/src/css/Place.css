@@ -1,0 +1,32 @@
+.place-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    color: black;
+    align-items: center;
+    text-decoration: none;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    line-height: 16px;
+}
+.place-left {
+    margin-left: 20px;
+}
+.place-right {
+    margin-right: 10px;
+    text-align: end;
+}
+.place-name {
+    font-size: 15px;
+}
+.place-address {
+    font-size: 12px;
+    color: #828282;
+}
+.place-tag {
+    font-size: 14px;
+}
+.place-distance {
+    margin: 0px 3px;
+    font-size: 12px;
+}

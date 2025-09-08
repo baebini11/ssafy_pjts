@@ -1,0 +1,17 @@
+#modal-body {
+    /* display: flex; */
+    text-align: center;
+    font-size: 15px;
+    font-weight: 700;
+    margin: 15px 0px 50px 0px;
+}
+
+#modal-login {
+    background: #FEE500;
+    display: flex;
+    gap: 20px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: #191919;
+    text-decoration-line: none;
+}

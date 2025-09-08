@@ -1,0 +1,31 @@
+.pagiNation {
+    width:40px;
+    height: fit-content;
+    max-height:200px;
+    overflow: hidden;
+    /* background: red; */
+    border-radius: 30px;
+    box-shadow: 0px 0px 10px #dfdfdf;
+    
+    > div {
+        background: #fff;
+    }
+}
+.pagiNationBody{
+    width: 40px;
+    max-height: 160px;
+    height: fit-content;
+    overflow: auto;
+    scroll-behavior: smooth;
+}
+.pagiNationNumber { 
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+}
+.pagiNationNumber.active {
+    background: #eaf2ff;
+    font-weight: 800;
+}

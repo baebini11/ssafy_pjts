@@ -1,0 +1,7 @@
+.mapToggle{
+    position: absolute;
+    left: calc(50% - 140px / 2);
+    top: calc(-20% + 50px + 44px + 20px);
+    filter: drop-shadow(-1px 1px 10px rgba(0, 0, 0, 0.05)) drop-shadow(1px -1px 10px rgba(0, 0, 0, 0.05));
+    z-index: 900;
+}

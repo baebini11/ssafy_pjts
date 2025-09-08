@@ -1,0 +1,43 @@
+.header{
+  margin: 0px;
+  padding: 2.5%;
+}
+
+
+.ProfileComponent {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: solid;
+    border-top-width: 1px;
+    border-color:rgb(199, 199, 199);
+  }
+
+  .ProfileImage {
+    width: 15%;
+    padding-right: 10px;
+    img {
+      width: 80%;
+      border-radius: 50%;
+    }
+  }
+  
+  .FriendInfo {
+    width: 55%;
+    /* text-align: left; */
+  }
+  
+  .FriendDM {
+    width: 20%;
+    font-size: 3rem;
+    text-decoration: none;
+  } 
+  
+  .FriendDetail {
+    width: 20%;
+    font-size: 3rem;
+    text-decoration: none;
+  }
+
+  

@@ -1,0 +1,36 @@
+.backBtn{
+    border-radius: 50%;
+    /* background-color: rgba(0, 0, 0, 0.1); */
+    background-color: none;
+    position: absolute;
+    left: 20px;
+    top: 50px;
+    cursor: pointer;
+}
+.messages{
+    display: flex;
+}
+
+.left{
+    color : green;
+    margin: 20px;
+    background-color: aqua;
+    width: 100px;
+    align-self: flex-start;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    /* border-bottom-left-radius: 10px; */
+    border-bottom-right-radius: 10px;
+}
+
+.right{
+    color : red;
+    margin: 20px;
+    background-color: aquamarine;
+    width: 100px;
+    align-self: flex-end;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    /* border-bottom-right-radius: 10px; */
+}

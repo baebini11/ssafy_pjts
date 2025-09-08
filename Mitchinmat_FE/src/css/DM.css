@@ -1,0 +1,118 @@
+.DMHeader{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(245, 247, 250);
+    padding-top: 20px;
+
+  }
+
+  .DMFriendName{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+      width: 90%;
+      padding-top: 1rem;
+      padding-bottom: 1rem;
+      span{
+          font-size: 1rem;
+          font-weight: 400;
+      }
+  }
+
+.DMBody{
+    padding-bottom: 30px;
+}
+  
+.messages{
+    display: flex;
+    flex-direction: column-reverse; /* 아래에서 위로 쌓이게 */
+    overflow-y: auto;
+    height: calc(100vh - 40px - 54px - env(safe-area-inset-bottom)); 
+    padding: calc(96px - 20px) 0px 0px 0px;
+    /* background-color: red; */
+}
+
+.leftBox{
+    display: flex;
+    justify-content: start;
+}
+
+.rightBox{
+    display: flex;
+    justify-content: end;
+}
+
+.messageLeft{
+    max-width: 90%;
+    padding: 5px 10px 5px 10px;
+    color : black;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 5px;
+    background-color: white;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    /* border-bottom-left-radius: 10px; */
+    border-bottom-right-radius: 10px;
+    word-break: break-all;
+}
+
+.messageRight{
+    max-width: 90%;
+    padding: 5px 10px 5px 10px;
+    color : black;
+    margin-top: 20px;
+    margin-right: 20px;
+    margin-left: 5px;
+    background-color: #E0F4F6;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    /* border-bottom-right-radius: 10px; */
+    word-break: break-all;
+}
+
+.sendTime{
+    display: flex;
+    align-items: flex-end;
+    font-size: 10px;
+}
+
+.DMFooter{
+    position: absolute;
+    /* bottom: calc(10px + 40px); */
+    bottom: calc(10px );
+    padding-bottom: env(safe-area-inset-bottom);
+    left: 10%;
+    width: 80%;
+    padding: 5px 10px 5px 15px;
+    border-radius: 50px;
+    min-height: 54px;
+    display: flex;
+    justify-content: space-between;
+    background-color:  white;
+    input{
+        outline: none;
+        border: none;
+        width: calc(100% - 100px);
+        word-break: keep-all;
+    }
+    img{
+        cursor: pointer;
+    }
+    div{
+        display: flex;
+        align-items: flex-end; 
+        height: 100%;
+        /* line-height: 54px; */
+        font-size: 10px;
+        color: rgb(151, 151, 151);
+    }
+}
+
+.chatItems{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}

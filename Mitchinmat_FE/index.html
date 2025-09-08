@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" style="height: 100%;">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="/favicon.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="Keywords" content="맛집, 공유, 강남 맛집, 성수 맛집, 홍대 맛집, 데이트, 이태원 맛집, 친구, 카페, 인스타, 추천, 지도" />
+    <meta
+      name="naver-site-verification"
+      content="43ece911118014b37bed388fb3f93bcc6fce3de5"
+    />
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TZ3PQKF8YW"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-TZ3PQKF8YW');
+    </script>
+
+    <title>믿친맛 - 믿을 수 있는 친구들의 맛집 공유</title>
+    <meta
+      name="description"
+      content="나, 친구, 친구의 친구가 저장한 맛집을 지도 위에서 확인해보세요. 광고 없는 친구들의 맛집을 찾아보세요."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="믿을 수 있는 친구들의 맛집 지도"
+    />
+    <meta
+      property="og:description"
+      content="나, 친구, 친구의 친구가 저장한 맛집을 지도 위에서 확인해보세요. 광고 없는 친구들의 맛집을 찾아보세요."
+    />
+    <meta
+      property="og:image"
+      content="https://s3.amazonaws.com/mitchinmat.com/section1.png"
+    />
+    <meta property="og:url" content="https://app.mitchinmat.com" />
+    <link rel="icon" href="favicon.png" />
+    <!--
+      manifest.json provides metadata used when your web app is installed on a
+      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
+    -->
+    <link rel="manifest" href="/manifest.json" />
+    <!--
+      Notice the use of  in the tags above.
+      It will be replaced with the URL of the `public` folder during the build.
+      Only files inside the `public` folder can be referenced from the HTML.
+
+      Unlike "/favicon.ico" or "favicon.ico", "/favicon.ico" will
+      work correctly both with client-side routing and a non-root public URL.
+      Learn how to configure a non-root public URL by running `npm run build`.
+    -->
+  </head>
+  <body style="margin: 0;display: flex;flex-direction: column;align-items: center;">
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root" style="width: 100%;max-width: 800px;position: relative;"></div>
+    <script type="module" src="/src/index.tsx"></script>
+    <script type="text/javascript" src="//dapi.kakao.com/v2/maps/sdk.js?appkey=%VITE_API_MAP_KEY%&autoload=false&libraries=clusterer"></script>
+  </body>
+</html>

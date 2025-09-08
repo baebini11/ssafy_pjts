@@ -1,0 +1,29 @@
+/* 검색창 배경화면 */
+.search-results { 
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    text-align: left;
+    z-index: 950;
+    background-color: white;
+  }
+
+  /* 검색 결과창 */
+.search-result{
+  position: absolute;
+  background-color: white;
+  left: 0;
+  width: 100%;
+  z-index: 900;
+  text-align: left;
+}
+
+.search-list {
+  width: 100%;
+  z-index: 1100;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}

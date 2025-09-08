@@ -1,0 +1,62 @@
+/* ToggleSwitch.module.css */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 120px;
+  height: 35px;
+  filter: drop-shadow(-1px 1px 5px rgba(60, 60, 60, 0.25)) drop-shadow(1px -1px 5px rgba(0, 0, 0, 0.25));
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: 0.4s;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* 중앙 정렬 */
+  color: white;
+  font-weight: bold;
+  font-size: 0.8em;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  left: 10px;
+  bottom: 7px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+/* 텍스트 애니메이션 */
+.text {
+  position: absolute;
+  transition: transform 0.4s;
+  width: 100px; /* 텍스트 너비 조정 */
+  text-align: center; /* 텍스트 중앙 정렬 */
+}
+
+input:checked + .slider {
+  background-color: #92DCE5;
+}
+
+input:checked + .slider:before {
+  transform: translateX(80px);
+}
+
+input:checked + .slider .text {
+  transform: translateX(-8px); /* 텍스트 오른쪽 이동 */
+}
+
+input:not(:checked) + .slider .text {
+  transform: translateX(8px); /* 텍스트 왼쪽 이동 */
+}

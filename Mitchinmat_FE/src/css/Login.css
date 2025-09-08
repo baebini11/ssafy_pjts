@@ -1,0 +1,18 @@
+div {
+    display: flex;
+    justify-content : center;
+    align-items : center;
+    height: 100%;
+}
+
+
+button {
+    background-color: var(--coz-purple-600);
+    z-index: 1500;
+    text-decoration: none;
+    border: none;
+    padding: 20px;
+    color: white;
+    border-radius: 30px;
+    cursor: grab;
+}

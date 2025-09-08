@@ -1,0 +1,20 @@
+.FriendHeader{
+  display: flex;
+  justify-content: space-between;
+  padding: 50px 20px 30px 20px;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+  
+.FriendList {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 10px;
+    padding-bottom: 100px;
+  }
+
+.syncHover :hover{
+  fill:rgb(176, 176, 176);
+}

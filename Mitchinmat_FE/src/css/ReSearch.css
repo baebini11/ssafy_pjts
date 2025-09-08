@@ -1,0 +1,22 @@
+.ReSearchButton {
+    background: white;
+    color: rgb(75, 123, 254);
+    width: 140px;
+    height: 25px;
+    z-index: 900;
+    position: absolute;
+    left: calc(50% - 140px / 2);    
+    top: calc(-20% + 50px + 54px);
+    margin-top: 20vh;
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px rgba(0,0,0,0.5);
+    z-index: 900;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    > div {
+        font-size: 14px;
+        font-weight: 400;
+    }
+    
+}
